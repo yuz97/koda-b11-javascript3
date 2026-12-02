@@ -9,23 +9,19 @@ const kelvin = celcius + 273.15;
 const reamur = (4 / 5) * celcius;
 
 const suhu = [
-  { satuan: "celcius", simbol: "C", nilai: celcius },
-  { satuan: "fahrenheit", simbol: "F", nilai: fahrenheit },
-  { satuan: "kelvin", simbol: "K", nilai: kelvin },
-  { satuan: "reamur", simbol: "R", nilai: reamur },
+  { satuan: "celcius", nilai: celcius },
+  { satuan: "fahrenheit", nilai: fahrenheit },
+  { satuan: "kelvin", nilai: kelvin },
+  { satuan: "reamur", nilai: reamur },
 ];
 
 console.log(
   suhu[0].satuan,
-  suhu[0].simbol,
   suhu[0].nilai,
   suhu[1].satuan,
-  suhu[1].simbol,
   suhu[1].nilai,
   suhu[2].satuan,
-  suhu[2].simbol,
   suhu[2].nilai,
   suhu[3].satuan,
-  suhu[3].simbol,
   suhu[3].nilai,
 );
