@@ -2,8 +2,8 @@
 flowchart TD
 
     START@{shape : circle, label : "start"}
-    INPUT@{shape : lean-r, label : "suhu" }
-    CELCIUS@{ shape : rect, label : "C = 5/4 × suhu" }
+    INPUT@{shape : lean-r, label : "C" }
+    REAMUR@{ shape : rect, label : "R = 5/4 × C "}
     FAHRENHEIT@{ shape : rect, label : " F= (9/5 × C) + 32"}
     KELVIN@{ shape : rect, label : "K = C + 273,15" }
     HASIL@{shape : lean-r, label : "hasil" }
@@ -11,8 +11,8 @@ flowchart TD
 
 
     START-->INPUT
-    INPUT-->CELCIUS
-    CELCIUS-->FAHRENHEIT
+    INPUT-->REAMUR
+    REAMUR-->FAHRENHEIT
     FAHRENHEIT-->KELVIN
     KELVIN-->HASIL
     HASIL-->FINISH
