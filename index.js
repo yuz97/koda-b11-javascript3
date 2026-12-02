@@ -4,22 +4,23 @@
 //buat juga flowchart
 
 let celcius = 37;
-const reamur = (4 / 5) * celcius;
-const fahrenheit = (9 / 5) * celcius + 32;
-const kelvin = celcius + 273.15;
+let res;
+let suhuTarget = 100;
 
-const suhu = [
-  { satuan: "celcius", nilai: celcius },
-  { satuan: "reamur", nilai: reamur },
-  { satuan: "fahrenheit", nilai: fahrenheit },
-  { satuan: "kelvin", nilai: kelvin },
-];
+let suhu = {
+  fahrenheit: (9 / 5) * celcius + 32,
+  kelvin: (9 / 5) * celcius + 32,
+  reamur: (4 / 5) * celcius,
+};
 
-console.log(
-  suhu[1].satuan,
-  suhu[1].nilai,
-  suhu[2].satuan,
-  suhu[2].nilai,
-  suhu[3].satuan,
-  suhu[3].nilai,
-);
+if (suhu["fahrenheit"] <= suhuTarget) {
+  res = (9 / 5) * celcius + 32;
+} else if (suhu["kelvin"] <= suhuTarget) {
+  res = celcius + 273.15;
+} else if (suhu["reamur"] <= suhuTarget) {
+  res = (4 / 5) * celcius;
+} else {
+  res = "suhu tidak sesuai";
+}
+
+console.log(res);
