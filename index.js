@@ -19,7 +19,7 @@ console.log(
   suhu[1].satuan,
   suhu[1].nilai,
   suhu[2].satuan,
-  suhu[2].satuan,
+  suhu[2].nilai,
   suhu[3].nilai,
   suhu[3].satuan,
 );
