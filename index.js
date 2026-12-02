@@ -14,13 +14,15 @@ let suhu = {
 };
 
 if (suhu["fahrenheit"] <= suhuTarget) {
-  res = (9 / 5) * celcius + 32;
+  res = suhu.fahrenheit;
+  console.log("fahrenheit", res);
 } else if (suhu["kelvin"] <= suhuTarget) {
-  res = celcius + 273.15;
+  res = suhu.kelvin;
+  console.log("kelivn", res);
 } else if (suhu["reamur"] <= suhuTarget) {
-  res = (4 / 5) * celcius;
+  res = suhu.reamur;
+  console.log("reamur", res);
 } else {
   res = "suhu tidak sesuai";
+  console.log(res);
 }
-
-console.log(res);
