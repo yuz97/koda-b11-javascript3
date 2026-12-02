@@ -26,7 +26,7 @@
 //switch case
 
 let res = 0;
-let celcius = 30;
+let celcius = 50;
 let suhu = {
   fahrenheit: (9 / 5) * celcius + 32,
   kelvin: celcius + 273.15,
