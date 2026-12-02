@@ -4,14 +4,14 @@
 //buat juga flowchart
 
 let celcius = 37;
-let res;
+let res = 0;
 let suhu = {
   fahrenheit: (9 / 5) * celcius + 32,
   kelvin: (9 / 5) * celcius + 32,
   reamur: (4 / 5) * celcius,
 };
 
-if (celcius <= 0) {
+if (celcius <= celcius) {
   res = suhu.fahrenheit;
 } else if (celcius >= 0 && celcius < 40) {
   res = suhu.kelvin;
