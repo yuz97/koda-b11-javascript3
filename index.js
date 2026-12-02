@@ -14,12 +14,9 @@ let suhu = {
 if (celcius <= 0) {
   console.log("fahrenheit", suhu.fahrenheit);
 } else if (celcius >= 0 && celcius < 40) {
-  res = suhu.kelvin;
   console.log("kelivn", suhu.kelvin);
 } else if (celcius >= 40) {
-  res = suhu.reamur;
   console.log("reamur", suhu.reamur);
 } else {
-  res = "suhu tidak sesuai";
-  console.log(res);
+  console.log("suhu tidak sesuai");
 }
