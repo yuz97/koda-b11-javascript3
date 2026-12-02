@@ -3,7 +3,7 @@
 
 //buat juga flowchart
 
-let celcius = 30;
+let celcius = 37;
 const reamur = (4 / 5) * celcius;
 const fahrenheit = (9 / 5) * celcius + 32;
 const kelvin = celcius + 273.15;
