@@ -10,9 +10,9 @@ const reamur = (4 / 5) * celcius;
 
 const suhu = [
   { satuan: "celcius", nilai: celcius },
+  { satuan: "reamur", nilai: reamur },
   { satuan: "fahrenheit", nilai: fahrenheit },
   { satuan: "kelvin", nilai: kelvin },
-  { satuan: "reamur", nilai: reamur },
 ];
 
 console.log(
