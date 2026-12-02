@@ -4,7 +4,7 @@
 //buat juga flowchart
 
 let celcius = 37;
-
+let res;
 let suhu = {
   fahrenheit: (9 / 5) * celcius + 32,
   kelvin: (9 / 5) * celcius + 32,
@@ -12,11 +12,13 @@ let suhu = {
 };
 
 if (celcius <= 0) {
-  console.log("fahrenheit", suhu.fahrenheit);
+  res = suhu.fahrenheit;
 } else if (celcius >= 0 && celcius < 40) {
-  console.log("kelivn", suhu.kelvin);
+  res = suhu.kelvin;
 } else if (celcius >= 40) {
-  console.log("reamur", suhu.reamur);
+  res = suhu.reamur;
 } else {
   console.log("suhu tidak sesuai");
 }
+
+console.log(res);
