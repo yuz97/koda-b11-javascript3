@@ -3,10 +3,10 @@
 
 //buat juga flowchart
 
-let celcius = 10;
+let celcius = 21;
+const reamur = (4 / 5) * celcius;
 const fahrenheit = (9 / 5) * celcius + 32;
 const kelvin = celcius + 273.15;
-const reamur = (4 / 5) * celcius;
 
 const suhu = [
   { satuan: "celcius", nilai: celcius },
