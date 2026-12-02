@@ -11,7 +11,7 @@ let suhu = {
   reamur: (4 / 5) * celcius,
 };
 
-if (celcius <= celcius) {
+if (celcius <= 0) {
   res = suhu.fahrenheit;
 } else if (celcius >= 0 && celcius < 40) {
   res = suhu.kelvin;
