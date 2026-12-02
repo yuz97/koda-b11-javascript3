@@ -7,7 +7,7 @@ let celcius = 37;
 let res = 0;
 let suhu = {
   fahrenheit: (9 / 5) * celcius + 32,
-  kelvin: (9 / 5) * celcius + 32,
+  kelvin: celcius + 273.15,
   reamur: (4 / 5) * celcius,
 };
 
@@ -22,3 +22,30 @@ if (celcius <= 0) {
 }
 
 console.log(res);
+
+//switch case
+
+// let res = 0;
+// let celcius = 0;
+// let suhu = {
+//   fahrenheit: (9 / 5) * celcius + 32,
+//   kelvin: (9 / 5) * celcius + 32,
+//   reamur: (4 / 5) * celcius,
+// };
+
+// switch (celcius == 37) {
+//   case celcius <= 0:
+//     res = suhu.fahrenheit;
+//     break;
+//   case celcius >= 0 && celcius < 40:
+//     res = suhu.kelvin;
+//     break;
+//   case celcius >= 40:
+//     res = suhu.reamur;
+//     break;
+
+//   default:
+//     console.log("suhu tidak sesuai");
+// }
+
+// console.log(res);
