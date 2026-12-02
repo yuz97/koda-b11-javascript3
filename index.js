@@ -3,9 +3,7 @@
 
 //buat juga flowchart
 
-let celcius = 37;
-let res;
-let suhuTarget = 100;
+let suhuTarget = 37;
 
 let suhu = {
   fahrenheit: (9 / 5) * celcius + 32,
@@ -13,13 +11,13 @@ let suhu = {
   reamur: (4 / 5) * celcius,
 };
 
-if (suhu["fahrenheit"] <= suhuTarget) {
+if (suhuTarget <= 0) {
   res = suhu.fahrenheit;
   console.log("fahrenheit", res);
-} else if (suhu["kelvin"] <= suhuTarget) {
+} else if (suhuTarget >= 0 && suhuTarget < 40) {
   res = suhu.kelvin;
   console.log("kelivn", res);
-} else if (suhu["reamur"] <= suhuTarget) {
+} else if (suhuTarget >= 40) {
   res = suhu.reamur;
   console.log("reamur", res);
 } else {
